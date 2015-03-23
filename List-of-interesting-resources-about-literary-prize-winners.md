@@ -3,3 +3,18 @@
 * [Literary Awards and Prizes](http://www.lukemastin.com/testing/awards/cgi-bin/awards.cgi) by Luke Waston.
 
 * [Journal Publications Visualization](http://neuralengr.com/asifr/journals/) by Asif Rahman, uses d3.js. 
+
+major awards according to bookbrowser.com:
+Pulitzer Prize for Letters, Drama and Music
+Man Booker Prize
+The John Newbery Medal
+Edgar Awards
+National Book Critics Circle Award
+National Book Awards
+Costa Book Awards
+Indie Booksellers’ Choice Awards
+
+some lists:
+
+http://en.wikipedia.org/wiki/List_of_winners_and_shortlisted_authors_of_the_Booker_Prize_for_Fiction
+
