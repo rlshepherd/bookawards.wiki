@@ -2,4 +2,4 @@
 
 * [Literary Awards and Prizes](http://www.lukemastin.com/testing/awards/cgi-bin/awards.cgi) by Luke Waston.
 
-* [Journal Publications Visualization)[http://neuralengr.com/asifr/journals/] by Asif Rahman, uses d3.js. 
+* [Journal Publications Visualization](http://neuralengr.com/asifr/journals/) by Asif Rahman, uses d3.js. 
