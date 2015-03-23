@@ -4,8 +4,8 @@
 
 * [Journal Publications Visualization](http://neuralengr.com/asifr/journals/) by Asif Rahman, uses d3.js. 
 
-major awards according to bookbrowser.com:
-* Pulitzer Prize for Letters, Drama and Music
+"Major" awards according to [bookbrowse.com](https://www.bookbrowse.com/awards/index.cfm):
+* Pulitzer Prize for Letters, Drama and Music. [List of winners on wikipedia.](http://en.wikipedia.org/wiki/List_of_winners_and_shortlisted_authors_of_the_Booker_Prize_for_Fiction)
 * Man Booker Prize
 * The John Newbery Medal
 * Edgar Awards
@@ -14,7 +14,5 @@ major awards according to bookbrowser.com:
 * Costa Book Awards
 * Indie Booksellers’ Choice Awards
 
-some lists:
 
-http://en.wikipedia.org/wiki/List_of_winners_and_shortlisted_authors_of_the_Booker_Prize_for_Fiction
 
