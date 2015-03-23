@@ -5,14 +5,14 @@
 * [Journal Publications Visualization](http://neuralengr.com/asifr/journals/) by Asif Rahman, uses d3.js. 
 
 major awards according to bookbrowser.com:
-Pulitzer Prize for Letters, Drama and Music
-Man Booker Prize
-The John Newbery Medal
-Edgar Awards
-National Book Critics Circle Award
-National Book Awards
-Costa Book Awards
-Indie Booksellers’ Choice Awards
+* Pulitzer Prize for Letters, Drama and Music
+* Man Booker Prize
+* The John Newbery Medal
+* Edgar Awards
+* National Book Critics Circle Award
+* National Book Awards
+* Costa Book Awards
+* Indie Booksellers’ Choice Awards
 
 some lists:
 
