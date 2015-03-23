@@ -5,8 +5,8 @@
 * [Journal Publications Visualization](http://neuralengr.com/asifr/journals/) by Asif Rahman, uses d3.js. 
 
 "Major" awards according to [bookbrowse.com](https://www.bookbrowse.com/awards/index.cfm):
-* Pulitzer Prize for Letters, Drama and Music. [List of winners on wikipedia.](http://en.wikipedia.org/wiki/List_of_winners_and_shortlisted_authors_of_the_Booker_Prize_for_Fiction)
-* Man Booker Prize
+* Pulitzer Prize for Letters, Drama and Music. 
+* **Man Booker Prize**: [List of Booker winners on wikipedia.](http://en.wikipedia.org/wiki/List_of_winners_and_shortlisted_authors_of_the_Booker_Prize_for_Fiction)
 * The John Newbery Medal
 * Edgar Awards
 * National Book Critics Circle Award
